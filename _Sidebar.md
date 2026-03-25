@@ -1,4 +1,4 @@
 ## [HOME](Home)
-#### 1. [INSTALL](Install)
-#### 2. [CONTACT](Contact)
-#### 3. [ABOUT](About)
+#### [1. Installation](Install)
+#### [2. Contact](Contact)
+#### [3. More Information](About)
